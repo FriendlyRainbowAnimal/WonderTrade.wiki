@@ -16,7 +16,7 @@ It allows you to trade one of your Pokemon into a pool of randomly generated/pla
 ### *`Usage`*
 Drag and drop the lastest release from the [Releases Page](https://github.com/FriendlyRainbowAnimal/WonderTrade/releases) into your server's ``../mods/`` directory to get started!
 
-After launching your server for the first time after installation, you will find newly generated configuration and storage files within your ``../config/wondertraders/`` directory.
+After launching your server for the first time after installation, you will find newly generated configuration and storage files within your ``../config/wondertrades/`` directory.
 
 From there, you can explore the many configuration nodes to tailor the plugin to your server's needs.
 
