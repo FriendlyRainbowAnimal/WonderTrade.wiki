@@ -147,7 +147,7 @@ return-pokemon-level-ranges = [
 ```
 >**`` DefaultValue = See Above List``** \
 ``Boolean (True/False) :`` \
-``Should "use-level-ranges" be enabled, this list controls a set of Ranges and Chances that the associated Range will be rolled. The range is calculated as both an upper and lower bound, and the chances are cumulative. This is used along with the Level value of the inputted Pokemon to choose an appropriate replacement. Elements of this list are to be COMMA (,) seperated should another elment follow it. Use the above default setting as an example.`` \
+``Should "use-level-ranges" be enabled, this list controls a set of associated Ranges and Chances that will be randomly selected based on their chance. The range is calculated as both an upper and lower bound, and the chances are cumulative. This is used along with the Level value of the inputted Pokemon to choose an appropriate replacement. Elements of this list are to be COMMA (,) seperated should another elment follow it. Use the above default setting as an example.``
 
 **`` Example:``** \
 A level 35 Pokemon is WonderTraded and the user rolls a "10" level range. This means the returned Pokemon will be within the level ranges of 25 to 45, and randomly chosen of all available Pokemon within those levels (Excluding Legendary Pokemon).`` 
@@ -185,7 +185,7 @@ You configure 10 sets of ranges and chances, and their total "chance" equates to
 ``This setting controls if Pokemon generated into the pool will have the "Undexable" SpecFlag causing them to not be added to your Pokedex when you obtain them, however will not modify Pokemon other user's input. See "undexable-player-trades" for more regarding the "Undexable" SpecFlag.``
 
 ---
-> **\# Causes all pokemon trade into the pool by players to be "Undexable" REQUIRES ANOTHER PLUGIN WHICH IMPLEMENTS (NerfThis by Licious) \
+> **\# Causes all pokemon traded into the pool by players to be "Undexable" REQUIRES ANOTHER PLUGIN WHICH IMPLEMENTS (NerfThis by Licious) \
 > undexable-player-trades=false**
 **`` DefaultValue = false``** \
 ``Boolean (True/False) :``\
