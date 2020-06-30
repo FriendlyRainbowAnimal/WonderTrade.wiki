@@ -5,11 +5,27 @@ If you update your config, remember to regenerate the WonderTrade pool for the P
 ___
 
 ___
-> **\# If true, trades involving shiny/legendary Pokemon will be broadcasted \
+> **\# If true, trades involving shiny/legendary Pokemon will be broadcast \
 > broadcast-trades=true**
 **`` DefaultValue = True``** \
 ``Boolean (True/False) :`` \
 ``This setting controls if the server will make attempts to broadcast a message to everyone should a player either input, or recieve a shiny/legendary pokemon.``
+
+---
+> **\# What type of special trades should be broadcast if they occur**
+```
+broadcastTypes = [
+    "SHINY",
+    "ULTRABEAST",
+    "LEGENDARY",
+    "CUSTOMTEXTURE",
+    "SPECIALTEXTURE",
+    "AURA"
+]
+```
+>**`` DefaultValue = See Above List``** \
+``Boolean (True/False) :`` \
+``Should "broadcast-trades" be enabled, this list controls a set of associated BroadcastTypes that define what types of trades will be broadcast. By removing a type, and reloading the config data of this plugin, you can change which kinds of Pokemon will trigger a Broadcast. All types are Broadcast by default. Elements of this list are to be COMMA (,) seperated should another elment follow it. Use the above default setting as an example.``
 
 ---
 > **\# If true, the pool will be regenerated when the server restarts \
@@ -204,5 +220,12 @@ You configure 10 sets of ranges and chances, and their total "chance" equates to
 **`` DefaultValue = "WonderTrade"``** \
 ``String (Text) : `` \
 ``This setting controls the "OriginlTrainer" name that is initially given to all Pokemon generated into the pool. This is occompanied by an empty UUID(ZeroUUID) and can only be modified by an external plugin or by enabling "modifyOriginalTrainer".``
+
+---
+> **\# Notify players when their WonderTrade cooldown has expired, allowing them to trade again \
+> notify-player-cooldown = true**
+**`` DefaultValue = true``** \
+``Boolean (True/False) :``\
+``This setting controls whether or not players will be notified when their cooldown for WonderTrade has elapsed. The internal Event is thrown regardless, such that if you wish to handle it yourself (Developer) you can by disabling this feature.``
 
 ---
