@@ -71,6 +71,7 @@ ___
 Permission Source | Permission | Permission Type | Purpose
 ------------ | ------------- | ------------- | -------------
 **/wondertrade** | wondertrade.command.base | Node | Command
+**/wondertrade menu (/wt)** | wondertrade.command.menu.base | Node | Command
 **/wondertrade trade \<slot>** | wondertrade.command.trade.base | Node | Command
 **/wondertrade trade [player] \<slot>** | wondertrade.command.trade.other | Node | Argument
 **/wondertrade regen** | wondertrade.command.regen.base | Node | Command
